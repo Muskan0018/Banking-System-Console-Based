@@ -5,10 +5,10 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-
+        boolean running = true;
         System.out.println("Welcome to Console Bank!!");
-
-        System.out.println("""
+        while (running) {
+            System.out.println("""
                 1) Open Account
                 2) Deposit
                 3) Withdraw
@@ -19,9 +19,11 @@ public class Main {
                 8) Exit
              """);
 
-        // Taking input from users (Options input)
-        System.out.print("Select Option: ");
-        String choice = scanner.nextLine().trim();
-        System.out.println("Selected Option: " + choice);
+            // Taking input from users (Options input)
+            System.out.print("Select Option: ");
+            String choice = scanner.nextLine().trim();
+            System.out.println("Selected Option: " + choice);
+        }
+
     }
 }
