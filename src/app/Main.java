@@ -21,7 +21,7 @@ public class Main {
 
             // Taking input from users (Options input)
             System.out.print("Select Option: ");
-            String choice = scanner.nextLine().trim();
+            String choice = scanner.nextLine().trim();   //trime()- here input dete time agar koi space ho to use remove kr dega
             System.out.println("Selected Option: " + choice);
 
             switch (choice) {
@@ -39,6 +39,18 @@ public class Main {
     }
 
     private static void openAccount(Scanner scanner) {
+        System.out.println("Customer Name: ");
+        String name = scanner.nextLine().trim();
+
+        System.out.println("Customer email: ");
+        String email = scanner.nextLine().trim();
+
+        System.out.println("Account Type (SAVINGS/CURRENT): ");
+        String type = scanner.nextLine().trim();
+
+        System.out.println("Initial deposite (optional, blank for 0): ");
+        String amountStr = scanner.nextLine().trim();
+        Double initial = Double.valueOf(amountStr);
     }
 
     private static void deposit(Scanner scanner) {
