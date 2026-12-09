@@ -16,7 +16,7 @@ public class Main {
                 5) Account Statement
                 6) List Accounts
                 7) Search Accounts by Customer Name
-                8) Exit
+                0) Exit
              """);
 
             // Taking input from users (Options input)
@@ -25,9 +25,37 @@ public class Main {
             System.out.println("Selected Option: " + choice);
 
             switch (choice) {
+                case "1" -> openAccount(scanner);
+                case "2" -> deposit(scanner);
+                case "3" -> withdraw(scanner);
+                case "4" -> transfer(scanner);
+                case "5" -> accountStatements(scanner);
+                case "6" -> listAcount(scanner);
+                case "7" -> searchAccounts(scanner);
                 case "0" -> running = false;
             }
         }
 
+    }
+
+    private static void openAccount(Scanner scanner) {
+    }
+
+    private static void deposit(Scanner scanner) {
+    }
+
+    private static void withdraw(Scanner scanner) {
+    }
+
+    private static void transfer(Scanner scanner) {
+    }
+
+    private static void accountStatements(Scanner scanner) {
+    }
+
+    private static void listAcount(Scanner scanner) {
+    }
+
+    private static void searchAccounts(Scanner scanner) {
     }
 }
