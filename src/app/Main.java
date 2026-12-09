@@ -23,6 +23,10 @@ public class Main {
             System.out.print("Select Option: ");
             String choice = scanner.nextLine().trim();
             System.out.println("Selected Option: " + choice);
+
+            switch (choice) {
+                case "0" -> running = false;
+            }
         }
 
     }
