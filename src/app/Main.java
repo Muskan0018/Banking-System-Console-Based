@@ -9,7 +9,7 @@ public class Main {
         System.out.println("Welcome to Console Bank!!");
         while (running) {
             System.out.println("""
-                1) Open Account
+                1) Open Account 
                 2) Deposit
                 3) Withdraw
                 4) Transfer
