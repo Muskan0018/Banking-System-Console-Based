@@ -27,6 +27,6 @@ public class BankServiceImpl implements BankService {
 
     private String getAccountNumber() {
         int size = accountRepository.findAll().size() + 1;
-        return String.format("AC%06d", size);
+        return String.format("AC%06d", size);    // %06 means 6 digit ka a/c no. hoga beech me 0 fill up ho jayega
     }
 }
