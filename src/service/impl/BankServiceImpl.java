@@ -13,7 +13,7 @@ public class BankServiceImpl implements BankService {
         // Change later ---> 10 + 1 = AC11
         String accountNumber = UUID.randomUUID().toString();
         Account a = new Account(accountNumber, accountType, (double) 0, customerId);
-// Save
+// Save (temporarily we can store the info in Map)
         return "";
     }
 }
